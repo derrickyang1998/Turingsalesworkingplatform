@@ -1,0 +1,480 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>TuringMarket 开发进度</title>
+  <link rel="icon" href="data:,">
+  <style>
+    :root {
+      color-scheme: light;
+      --ink: #121826;
+      --muted: #667085;
+      --line: #d9dee8;
+      --panel: #ffffff;
+      --canvas: #f4f6f9;
+      --blue: #2868d7;
+      --green: #117a55;
+      --green-soft: #e8f5ef;
+      --amber: #9a5b08;
+      --amber-soft: #fff2d8;
+      --slate: #344054;
+      --soft: #eef2f7;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      min-width: 320px;
+      color: var(--ink);
+      background: var(--canvas);
+      font-family: Inter, "Microsoft YaHei", "PingFang SC", Arial, sans-serif;
+      font-size: 14px;
+      line-height: 1.55;
+    }
+
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 10;
+      border-bottom: 1px solid var(--line);
+      background: rgba(255, 255, 255, 0.97);
+    }
+
+    .bar,
+    main {
+      width: min(1420px, calc(100% - 40px));
+      margin: 0 auto;
+    }
+
+    .bar {
+      min-height: 72px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      min-width: 0;
+    }
+
+    .brand-mark {
+      width: 34px;
+      height: 34px;
+      display: grid;
+      place-items: center;
+      flex: 0 0 auto;
+      border-radius: 7px;
+      color: #fff;
+      background: var(--ink);
+      font-size: 12px;
+      font-weight: 800;
+    }
+
+    h1,
+    h2,
+    p { margin: 0; }
+
+    h1 {
+      font-size: 18px;
+      line-height: 1.25;
+    }
+
+    .subtitle,
+    .meta,
+    .hint { color: var(--muted); }
+
+    .status-line {
+      display: flex;
+      align-items: center;
+      gap: 9px;
+      white-space: nowrap;
+      font-weight: 700;
+      color: var(--green);
+    }
+
+    .status-dot {
+      width: 9px;
+      height: 9px;
+      border-radius: 50%;
+      background: var(--green);
+      box-shadow: 0 0 0 4px var(--green-soft);
+    }
+
+    main {
+      display: grid;
+      gap: 18px;
+      padding: 24px 0 48px;
+    }
+
+    .overview {
+      display: grid;
+      grid-template-columns: minmax(0, 1.55fr) minmax(300px, 0.8fr);
+      gap: 18px;
+    }
+
+    .band,
+    .panel,
+    .metric,
+    .release,
+    .phase {
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      background: var(--panel);
+    }
+
+    .band,
+    .panel { padding: 22px; }
+
+    .eyebrow {
+      color: var(--blue);
+      font-size: 12px;
+      font-weight: 800;
+      text-transform: uppercase;
+    }
+
+    .release-title {
+      margin-top: 7px;
+      font-size: clamp(24px, 3vw, 38px);
+      line-height: 1.18;
+    }
+
+    .release-copy {
+      max-width: 880px;
+      margin-top: 10px;
+      color: var(--slate);
+      font-size: 15px;
+    }
+
+    .chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 18px;
+    }
+
+    .chip {
+      display: inline-flex;
+      align-items: center;
+      min-height: 30px;
+      padding: 4px 10px;
+      border: 1px solid #cbd5e1;
+      border-radius: 6px;
+      color: var(--slate);
+      background: #fff;
+      font-size: 12px;
+      font-weight: 700;
+    }
+
+    .chip.good {
+      border-color: #a7d7c3;
+      color: var(--green);
+      background: var(--green-soft);
+    }
+
+    .focus h2,
+    .section-head h2 {
+      font-size: 17px;
+      line-height: 1.3;
+    }
+
+    .focus-list {
+      display: grid;
+      gap: 12px;
+      margin-top: 16px;
+    }
+
+    .focus-row {
+      display: grid;
+      grid-template-columns: 28px minmax(0, 1fr);
+      gap: 10px;
+      align-items: start;
+    }
+
+    .index {
+      width: 28px;
+      height: 28px;
+      display: grid;
+      place-items: center;
+      border-radius: 6px;
+      color: var(--blue);
+      background: #edf3ff;
+      font-size: 12px;
+      font-weight: 800;
+    }
+
+    .metrics {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 12px;
+    }
+
+    .metric { padding: 16px; }
+
+    .metric strong {
+      display: block;
+      margin-top: 5px;
+      font-size: 22px;
+      line-height: 1.2;
+    }
+
+    .section-head {
+      display: flex;
+      align-items: end;
+      justify-content: space-between;
+      gap: 16px;
+      margin-bottom: 16px;
+    }
+
+    .phase-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 10px;
+    }
+
+    .phase {
+      display: grid;
+      grid-template-columns: 72px minmax(0, 1fr) auto;
+      gap: 14px;
+      align-items: center;
+      padding: 14px;
+    }
+
+    .phase-code {
+      color: var(--muted);
+      font-size: 12px;
+      font-weight: 800;
+    }
+
+    .phase-name { font-weight: 800; }
+
+    .badge {
+      min-width: 70px;
+      padding: 5px 8px;
+      border-radius: 6px;
+      text-align: center;
+      font-size: 12px;
+      font-weight: 800;
+    }
+
+    .badge.live {
+      color: var(--green);
+      background: var(--green-soft);
+    }
+
+    .badge.active {
+      color: #174ea6;
+      background: #e8f0fe;
+    }
+
+    .badge.queued {
+      color: var(--amber);
+      background: var(--amber-soft);
+    }
+
+    .release-list {
+      display: grid;
+      gap: 10px;
+    }
+
+    .release {
+      display: grid;
+      grid-template-columns: minmax(210px, 0.55fr) minmax(0, 1fr) auto;
+      gap: 16px;
+      align-items: center;
+      padding: 14px 16px;
+    }
+
+    .release code {
+      color: var(--blue);
+      font-family: Consolas, "SFMono-Regular", monospace;
+      font-size: 12px;
+      font-weight: 700;
+    }
+
+    .pipeline {
+      display: grid;
+      grid-template-columns: repeat(6, minmax(0, 1fr));
+      gap: 8px;
+      margin-top: 16px;
+    }
+
+    .step {
+      position: relative;
+      min-height: 84px;
+      padding: 12px;
+      border: 1px solid var(--line);
+      border-top: 3px solid var(--blue);
+      border-radius: 7px;
+      background: #fff;
+    }
+
+    .step b { display: block; margin-bottom: 4px; }
+
+    .notice {
+      margin-top: 14px;
+      padding: 12px 14px;
+      border-left: 4px solid var(--amber);
+      background: var(--amber-soft);
+      color: #6b4308;
+    }
+
+    footer {
+      display: flex;
+      justify-content: space-between;
+      gap: 18px;
+      padding-top: 4px;
+      color: var(--muted);
+      font-size: 12px;
+    }
+
+    @media (max-width: 920px) {
+      .overview,
+      .phase-grid { grid-template-columns: 1fr; }
+      .metrics { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .pipeline { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+      .release { grid-template-columns: 1fr; gap: 6px; }
+      .release .badge { justify-self: start; }
+    }
+
+    @media (max-width: 560px) {
+      .bar,
+      main { width: min(100% - 24px, 1420px); }
+      .bar { min-height: 86px; align-items: flex-start; padding: 14px 0; }
+      .status-line { white-space: normal; justify-content: flex-end; text-align: right; }
+      .metrics,
+      .pipeline { grid-template-columns: 1fr; }
+      .phase { grid-template-columns: 58px minmax(0, 1fr); }
+      .phase .badge { grid-column: 2; justify-self: start; }
+      .band,
+      .panel { padding: 16px; }
+      footer { flex-direction: column; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="bar">
+      <div class="brand">
+        <div class="brand-mark" aria-hidden="true">TM</div>
+        <div>
+          <h1>TuringMarket 开发进度</h1>
+          <p class="subtitle">Development delivery control board</p>
+        </div>
+      </div>
+      <div class="status-line"><span class="status-dot" aria-hidden="true"></span>生产已上线 / Production online</div>
+    </div>
+  </header>
+
+  <main>
+    <section class="overview" aria-label="当前版本概览">
+      <div class="band">
+        <p class="eyebrow">Current production release · 当前生产版本</p>
+        <h2 class="release-title">v0.9.40 · Phase 7B Provider 项目本地日采集门禁</h2>
+        <p class="release-copy">Provider 定时采集已从 15 分钟时间桶改为每个项目本地日最多一次：同一天重复 tick 只重放既有运行，跨本地日才创建新运行；时区与间隔由服务端控制，缺少 Provider 配置继续失败关闭。</p>
+        <div class="chips">
+          <span class="chip good">2026-09-30 线上已验收</span>
+          <span class="chip">Schema v32</span>
+          <span class="chip">Focused tests 10 / 10</span>
+          <span class="chip">Release contracts 65 / 65</span>
+          <span class="chip">Browser smoke 3 / 3</span>
+          <span class="chip">Local-day guard online</span>
+          <span class="chip">Protected credentials 39</span>
+          <span class="chip">Phase 7B bounded slice</span>
+          <span class="chip good">Production online</span>
+        </div>
+      </div>
+
+      <aside class="panel focus" aria-label="当前开发焦点">
+        <h2>下一开发焦点 / Next</h2>
+        <div class="focus-list">
+          <div class="focus-row"><span class="index">1</span><div><b>Phase 7B 回流与对账</b><p class="hint">Hourly inbound allowlist, 02:00 reconciliation, dead-letter and conflict handling</p></div></div>
+          <div class="focus-row"><span class="index">2</span><div><b>第 8 阶段证据收口</b><p class="hint">Unified admin coverage, remaining tenant boundaries, recovery and performance evidence</p></div></div>
+          <div class="focus-row"><span class="index">3</span><div><b>Phase 9 候选评审</b><p class="hint">Per-feature product approval before implementation</p></div></div>
+        </div>
+      </aside>
+    </section>
+
+    <section class="metrics" aria-label="发布数据">
+      <div class="metric"><span class="meta">聚焦回归</span><strong>10 / 10</strong><span class="hint">Provider ledger, local-day replay, quota and failure boundaries</span></div>
+      <div class="metric"><span class="meta">发布合同</span><strong>65 / 65</strong><span class="hint">Trusted source, lifecycle and rollback contracts</span></div>
+      <div class="metric"><span class="meta">中断恢复</span><strong>ROLLBACK OK</strong><span class="hint">Retained lifecycle recovered before clean redeploy</span></div>
+      <div class="metric"><span class="meta">线上验收</span><strong>PASS</strong><span class="hint">Health, main routes, PM2, Nginx and credential guards</span></div>
+    </section>
+
+    <section class="panel" aria-labelledby="roadmap-title">
+      <div class="section-head">
+        <div><h2 id="roadmap-title">路线图位置 / Roadmap position</h2><p class="hint">已验收能力继续增量演进，不把阶段号当作虚假完成百分比。</p></div>
+        <span class="chip good">Phase 8 closeout</span>
+      </div>
+      <div class="phase-grid">
+        <div class="phase"><span class="phase-code">Phase 1-3</span><div><div class="phase-name">安全、基线与产品壳层</div><div class="hint">Security, regression guardrails, UX shell</div></div><span class="badge live">生产基线</span></div>
+        <div class="phase"><span class="phase-code">Phase 4-5</span><div><div class="phase-name">组织主链与 CRM 工作台</div><div class="hint">Organization spine and CRM workspace</div></div><span class="badge live">生产基线</span></div>
+        <div class="phase"><span class="phase-code">Phase 6</span><div><div class="phase-name">AI、知识库、方案与 PPT</div><div class="hint">Core loop live; continuing bounded upgrades</div></div><span class="badge live">已上线</span></div>
+        <div class="phase"><span class="phase-code">Phase 7/7B</span><div><div class="phase-name">网红执行与内容效果数据</div><div class="hint">Provider local-day guard and Feishu delivery live; inbound reconciliation remains queued</div></div><span class="badge active">切片上线</span></div>
+        <div class="phase"><span class="phase-code">Phase 8</span><div><div class="phase-name">管理、权益与多租户治理</div><div class="hint">Current: plans, expiry, quota, durable concurrency</div></div><span class="badge active">进行中</span></div>
+        <div class="phase"><span class="phase-code">Phase 9-10</span><div><div class="phase-name">销售增长候选与 V1 收口</div><div class="hint">Per-feature approval, then production hardening</div></div><span class="badge queued">待排期</span></div>
+      </div>
+    </section>
+
+    <section class="panel" aria-labelledby="release-title">
+      <div class="section-head">
+        <div><h2 id="release-title">近期生产版本 / Recent releases</h2><p class="hint">每个条目均独立备份、上线并做线上验收。</p></div>
+      </div>
+      <div class="release-list">
+        <div class="release"><code>v0.9.40 · 2026-09-30</code><div><b>Provider 项目本地日采集门禁</b><p class="hint">At-most-once scheduled collection per campaign local day, configurable server time zone and interval; focused 10/10, release contracts 65/65, browser smoke 3/3</p></div><span class="badge live">ONLINE</span></div>
+        <div class="release"><code>v0.9.39 · 2026-09-28</code><div><b>性能数据飞书定时投递与状态</b><p class="hint">Service-side scheduler, deterministic current-state/daily-snapshot operations, visible status, fail-closed external gate; focused 26/26, trusted 97/97, online smoke passed</p></div><span class="badge live">ONLINE</span></div>
+        <div class="release"><code>v0.9.38 · 2026-09-28</code><div><b>性能数据飞书幂等投递切片</b><p class="hint">Approved mapping, current-state upsert, daily snapshot append, durable receipts, reconciliation and explicit retry; focused 89/89 and trusted 97/97</p></div><span class="badge live">ONLINE</span></div>
+        <div class="release"><code>v0.9.37 · 2026-09-28</code><div><b>Phase 8 来源档案连续性</b><p class="hint">Exact schema-v32 source profile and no-op adoption; candidate matrix 148/148; browser, public health, and protected-credential acceptance verified</p></div><span class="badge live">ONLINE</span></div>
+        <div class="release"><code>v0.9.36 · 2026-09-28</code><div><b>需求与方案组织边界</b><p class="hint">Migration v32; replay and browser gates passed; public health and protected-credential acceptance verified</p></div><span class="badge live">ONLINE</span></div>
+        <div class="release"><code>v0.9.35 · 2026-09-28</code><div><b>管理控制室运营健康状态投影</b><p class="hint">Explicit healthy, pending, attention, no-data states; focused matrix 28/28; remote acceptance passed</p></div><span class="badge live">ONLINE</span></div>
+        <div class="release"><code>v0.9.34 · 2026-09-24</code><div><b>管理控制室组织级健康投影</b><p class="hint">Tenant-level Provider, Feishu, import, workflow projection; included in current production source</p></div><span class="badge live">ONLINE</span></div>
+        <div class="release"><code>v0.9.33 · 2026-09-24</code><div><b>AI 审计夹具兼容性修复</b><p class="hint">Current quota/concurrency read projections; focused matrix 43/43; production pending</p></div><span class="badge active">VERIFIED</span></div>
+        <div class="release"><code>v0.9.32 · 2026-09-24</code><div><b>管理控制室运营健康投影</b><p class="hint">Provider, Feishu, import, workflow, security projection; 28/28 tests</p></div><span class="badge active">READY</span></div>
+        <div class="release"><code>v0.9.31 · 2026-09-24</code><div><b>Phase 8 收口测试契约对账</b><p class="hint">Migration 024 9/9, campaign access 35/35, verification-only</p></div><span class="badge active">AUDITED</span></div>
+        <div class="release"><code>v0.9.30 · 2026-09-24</code><div><b>组织计费能力证据收口</b><p class="hint">Schema v31, immutable statements, 27/27 focused tests, read-only production confirmation</p></div><span class="badge active">AUDITED</span></div>
+        <div class="release"><code>v0.9.26 · 2026-09-21</code><div><b>AI Provider 持久并发预留</b><p class="hint">Durable permit, fail-closed admission, exact restore</p></div><span class="badge live">ONLINE</span></div>
+        <div class="release"><code>v0.9.25 · 2026-09-21</code><div><b>组织月度共享 AI 配额</b><p class="hint">UTC monthly quota, provider preflight, audited editing</p></div><span class="badge live">ONLINE</span></div>
+        <div class="release"><code>v0.9.24 · 2026-09-21</code><div><b>订阅到期控制</b><p class="hint">Server expiry, typed denial, audited renewal</p></div><span class="badge live">ONLINE</span></div>
+        <div class="release"><code>v0.9.23 · 2026-09-20</code><div><b>套餐目录与模块权益</b><p class="hint">Immutable catalog and live entitlement intersection</p></div><span class="badge live">ONLINE</span></div>
+        <div class="release"><code>v0.9.22 · 2026-09-20</code><div><b>需求 XLSX 解析兼容</b><p class="hint">Standard OOXML directory records accepted safely</p></div><span class="badge live">ONLINE</span></div>
+      </div>
+    </section>
+
+    <section class="panel" aria-labelledby="cadence-title">
+      <div class="section-head">
+        <div><h2 id="cadence-title">一功能一上线 / One feature, one release</h2><p class="hint">功能完成后当轮上线，不等待阶段结束，也不等待无关的繁重全量测试。</p></div>
+      </div>
+      <div class="pipeline">
+        <div class="step"><b>1 · 单功能</b><span class="hint">One useful slice</span></div>
+        <div class="step"><b>2 · 定向测试</b><span class="hint">Affected tests only</span></div>
+        <div class="step"><b>3 · 独立审查</b><span class="hint">One reviewer approval</span></div>
+        <div class="step"><b>4 · 验证备份</b><span class="hint">Verified rollback point</span></div>
+        <div class="step"><b>5 · 立即上线</b><span class="hint">Deploy in same round</span></div>
+        <div class="step"><b>6 · 线上冒烟</b><span class="hint">Health, login, feature</span></div>
+      </div>
+      <div class="notice"><b>执行规则：</b>普通功能只跑受影响测试、必要安全检查和一次独立审查，通过后验证备份并在同一轮立即上线。完整回归仅由阶段收口或 schema、认证/授权、租户权威、共享基础设施、真实外部写入等高风险边界触发；即使触发，也只增加该风险所需门禁。失败的安全门禁、备份和线上验收仍然阻断发布。</div>
+    </section>
+
+    <footer>
+      <span>Production: http://8.163.129.160/</span>
+      <span>记录更新：2026-09-30 · 浏览器打开时间：<span id="opened-at">--</span></span>
+    </footer>
+  </main>
+
+  <script>
+    const openedAt = document.getElementById('opened-at');
+    if (openedAt) {
+      openedAt.textContent = new Intl.DateTimeFormat('zh-CN', {
+        dateStyle: 'medium',
+        timeStyle: 'short'
+      }).format(new Date());
+    }
+  </script>
+</body>
+</html>

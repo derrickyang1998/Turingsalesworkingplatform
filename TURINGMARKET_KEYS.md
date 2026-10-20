@@ -1,0 +1,11 @@
+DEEPSEEK_API_KEY=replace_with_private_value
+SERVER_IP=<protected-production-host>
+SSH_KEY_PATH=C:\Users\29272\.ssh\turingmarket_deploy
+ROOT_PASSWORD=replace_with_private_value
+GITHUB_REPO=https://github.com/derrickyang1998/Turingsalesworkingplatform
+GIT_BRANCH=codex/phase-2-customer-pipeline
+ADMIN_LOGIN=admin / replace_with_private_value
+NODE_VERSION=v20.20.2
+SERVER_DIR=/root/turingmarket/platform
+DB_TYPE=sql.js (WASM SQLite)
+PORT=3002 (Node) / 80 (Nginx)

@@ -1,0 +1,797 @@
+{
+  "schemaVersion": 1,
+  "sourceCommit": "575b683cfb10e4ddd909871c91b78841d22396a7",
+  "source": ".superpowers/sdd/browser-baseline-current",
+  "comparisonMode": "reviewed-shared-shell-redesign",
+  "approvalRecord": "docs/product/2026-07-phase3-visual-change-record.md",
+  "reviewStatus": "approved",
+  "rawCaptureCount": 72,
+  "contactSheetCount": 9,
+  "rawCaptures": [
+    {
+      "path": "public/fixture-1440/public-login.png",
+      "sha256": "9519402c6bbb01c76a629e6c30f26b685fca00bc247103480789bbfae9b7f5a4",
+      "bytes": 22726,
+      "width": 1440,
+      "height": 900,
+      "contactSheet": "fixture-1440-3.png",
+      "contactSheetIndex": 5
+    },
+    {
+      "path": "admin/fixture-1440/admin-crm-board.png",
+      "sha256": "414383d557555bc5832de76a6b6dddf8a5c8529666af86cd2c859d8a860f20e5",
+      "bytes": 104230,
+      "width": 1440,
+      "height": 900,
+      "contactSheet": "fixture-1440-1.png",
+      "contactSheetIndex": 8
+    },
+    {
+      "path": "admin/fixture-1440/admin-crm-detail-pipeline.png",
+      "sha256": "5367f88f2ac34d83029a4a0b8e4754d28b8d0341a14140b37c0aa9a87916052a",
+      "bytes": 89098,
+      "width": 1440,
+      "height": 900,
+      "contactSheet": "fixture-1440-2.png",
+      "contactSheetIndex": 2
+    },
+    {
+      "path": "admin/fixture-1440/admin-crm-detail-seapool.png",
+      "sha256": "682c9e6c242fa1640e798d498a53237a6e9104657d783b1ad87b281d5fb48152",
+      "bytes": 81854,
+      "width": 1440,
+      "height": 900,
+      "contactSheet": "fixture-1440-2.png",
+      "contactSheetIndex": 3
+    },
+    {
+      "path": "admin/fixture-1440/admin-crm-detail-opportunities.png",
+      "sha256": "401543601c4753ffc36f50f33683d8c024a348e5fb59c41a841a4e208e2b4175",
+      "bytes": 55586,
+      "width": 1440,
+      "height": 900,
+      "contactSheet": "fixture-1440-2.png",
+      "contactSheetIndex": 1
+    },
+    {
+      "path": "admin/fixture-1440/admin-brand.png",
+      "sha256": "dae2965aeb82e9ddf9655ff3334b3de5390ef87b1201540cf5151b5862c1b4a3",
+      "bytes": 124106,
+      "width": 1440,
+      "height": 900,
+      "contactSheet": "fixture-1440-1.png",
+      "contactSheetIndex": 7
+    },
+    {
+      "path": "admin/fixture-1440/admin-strategy.png",
+      "sha256": "dbb0fe6fd261fe341301cc51d83cdd75b5d9f0ef29dea71d59691e366bd01b3c",
+      "bytes": 63230,
+      "width": 1440,
+      "height": 900,
+      "contactSheet": "fixture-1440-2.png",
+      "contactSheetIndex": 8
+    },
+    {
+      "path": "admin/fixture-1440/admin-demand-ppt.png",
+      "sha256": "63883748e209704db3611c61c012c29b41d8959af4a859c3cec8fdd84edaf016",
+      "bytes": 68043,
+      "width": 1440,
+      "height": 900,
+      "contactSheet": "fixture-1440-2.png",
+      "contactSheetIndex": 4
+    },
+    {
+      "path": "admin/fixture-1440/admin-m4-tab1.png",
+      "sha256": "544d75daf73d88dbed8e99682052ecfc0c13571ba9dc963303914ff0b3ae9e3b",
+      "bytes": 65060,
+      "width": 1440,
+      "height": 900,
+      "contactSheet": "fixture-1440-2.png",
+      "contactSheetIndex": 5
+    },
+    {
+      "path": "admin/fixture-1440/admin-m4-tab2.png",
+      "sha256": "8182f86ef4390dc0a564f8c2aa281cd89041b28941aed447b08f6a0b2a1ee538",
+      "bytes": 59987,
+      "width": 1440,
+      "height": 900,
+      "contactSheet": "fixture-1440-2.png",
+      "contactSheetIndex": 6
+    },
+    {
+      "path": "admin/fixture-1440/admin-m4-tab3.png",
+      "sha256": "c9ee8b785300dbe45e2a411bef78b9d8f4b098b948d608300182f679355bab66",
+      "bytes": 69055,
+      "width": 1440,
+      "height": 900,
+      "contactSheet": "fixture-1440-2.png",
+      "contactSheetIndex": 7
+    },
+    {
+      "path": "admin/fixture-1440/admin-ai.png",
+      "sha256": "4f2f531a9acb30180e10f6cbe95a0e0f80a48c19b3cb08ee0eef9c60dfb59aa1",
+      "bytes": 55166,
+      "width": 1440,
+      "height": 900,
+      "contactSheet": "fixture-1440-1.png",
+      "contactSheetIndex": 6
+    },
+    {
+      "path": "admin/fixture-1440/admin-workflow-designer.png",
+      "sha256": "d56090f7fb36256b902e9bca49662d26ae454dd9fc0bff538b7a6cd59794152b",
+      "bytes": 44893,
+      "width": 1440,
+      "height": 900,
+      "contactSheet": "fixture-1440-3.png",
+      "contactSheetIndex": 1
+    },
+    {
+      "path": "admin/fixture-1440/admin-workflow-templates.png",
+      "sha256": "fdfa8a0a6e93da88113e9073ba85d87074d9943a7c8b339389ca7c489d701c44",
+      "bytes": 46803,
+      "width": 1440,
+      "height": 900,
+      "contactSheet": "fixture-1440-3.png",
+      "contactSheetIndex": 4
+    },
+    {
+      "path": "admin/fixture-1440/admin-workflow-instances.png",
+      "sha256": "df964f99b6e89af546c91940d90c0f4274852ec0b27a952d1e2ec6abbc5a86c7",
+      "bytes": 46655,
+      "width": 1440,
+      "height": 900,
+      "contactSheet": "fixture-1440-3.png",
+      "contactSheetIndex": 2
+    },
+    {
+      "path": "admin/fixture-1440/admin-workflow-tasks.png",
+      "sha256": "cec9f82e15e07a73f0989add7b3bb69599232eae4d7bbbe9ff431267cd08585f",
+      "bytes": 59424,
+      "width": 1440,
+      "height": 900,
+      "contactSheet": "fixture-1440-3.png",
+      "contactSheetIndex": 3
+    },
+    {
+      "path": "admin/fixture-1440/admin-admin-overview.png",
+      "sha256": "c52a1a6c6f02fedd9ecd1a8f3503478a22df1cc65035dcf5dae0bc3b8b7b82cb",
+      "bytes": 87335,
+      "width": 1440,
+      "height": 900,
+      "contactSheet": "fixture-1440-1.png",
+      "contactSheetIndex": 3
+    },
+    {
+      "path": "admin/fixture-1440/admin-admin-users.png",
+      "sha256": "3fcfdf788d95e61934809205e85505484815e6edf5b65d205fc6df56d744760c",
+      "bytes": 59381,
+      "width": 1440,
+      "height": 900,
+      "contactSheet": "fixture-1440-1.png",
+      "contactSheetIndex": 5
+    },
+    {
+      "path": "admin/fixture-1440/admin-admin-knowledge.png",
+      "sha256": "ee34233d26008de2653388fb5685b37459574783409e2475467963c7de7c42f0",
+      "bytes": 44961,
+      "width": 1440,
+      "height": 900,
+      "contactSheet": "fixture-1440-1.png",
+      "contactSheetIndex": 2
+    },
+    {
+      "path": "admin/fixture-1440/admin-admin-ai-audit.png",
+      "sha256": "47e9f8c805319dfc10c7e17224e7b4da583d167531282649e5c149a1ead0f1de",
+      "bytes": 51899,
+      "width": 1440,
+      "height": 900,
+      "contactSheet": "fixture-1440-1.png",
+      "contactSheetIndex": 1
+    },
+    {
+      "path": "admin/fixture-1440/admin-admin-tokens.png",
+      "sha256": "3067dfb1c3322173e136a5a998241933e2f4fb4e7cd7d9622fdfc10ca995803e",
+      "bytes": 44632,
+      "width": 1440,
+      "height": 900,
+      "contactSheet": "fixture-1440-1.png",
+      "contactSheetIndex": 4
+    },
+    {
+      "path": "user/fixture-1440/user-crm-board.png",
+      "sha256": "2bed0e59386de76ebe9eaab5a73bb82786db88e56d04cb1cd28a7cc368cf6d80",
+      "bytes": 102089,
+      "width": 1440,
+      "height": 900,
+      "contactSheet": "fixture-1440-3.png",
+      "contactSheetIndex": 7
+    },
+    {
+      "path": "user/fixture-1440/user-crm-detail.png",
+      "sha256": "59e46ab7d804c7cd2b4e57f6b38fa9e8607bfd769703f20bd116c60c6ef04e81",
+      "bytes": 86410,
+      "width": 1440,
+      "height": 900,
+      "contactSheet": "fixture-1440-3.png",
+      "contactSheetIndex": 8
+    },
+    {
+      "path": "user/fixture-1440/user-ai.png",
+      "sha256": "e6f4c6af0129d77f8a27cbe8f8f6189e6714c8eb26c271cbcb8fea920443f27c",
+      "bytes": 53116,
+      "width": 1440,
+      "height": 900,
+      "contactSheet": "fixture-1440-3.png",
+      "contactSheetIndex": 6
+    },
+    {
+      "path": "public/fixture-1920/public-login.png",
+      "sha256": "ea87d7f7fb7ad6b02a02663536bb4cdf226479b18ccf626920c39d01ae1ca30e",
+      "bytes": 25522,
+      "width": 1920,
+      "height": 1080,
+      "contactSheet": "fixture-1920-3.png",
+      "contactSheetIndex": 5
+    },
+    {
+      "path": "admin/fixture-1920/admin-crm-board.png",
+      "sha256": "37049bcf4d7cf57ac45a2dfaabc6ab59150417c6104652a8ac477020c0476560",
+      "bytes": 111883,
+      "width": 1920,
+      "height": 1080,
+      "contactSheet": "fixture-1920-1.png",
+      "contactSheetIndex": 8
+    },
+    {
+      "path": "admin/fixture-1920/admin-crm-detail-pipeline.png",
+      "sha256": "00aecdd156aeb8801538d5031bb13b4a2a0e971e84b7ff51d898e8438fe949d6",
+      "bytes": 93726,
+      "width": 1920,
+      "height": 1080,
+      "contactSheet": "fixture-1920-2.png",
+      "contactSheetIndex": 2
+    },
+    {
+      "path": "admin/fixture-1920/admin-crm-detail-seapool.png",
+      "sha256": "b97c1dfafc048fdb8ea74a9f6e2fb6cf5f2a72e7c26ddb74f728f9aeec85abd2",
+      "bytes": 85914,
+      "width": 1920,
+      "height": 1080,
+      "contactSheet": "fixture-1920-2.png",
+      "contactSheetIndex": 3
+    },
+    {
+      "path": "admin/fixture-1920/admin-crm-detail-opportunities.png",
+      "sha256": "00bdb208f3867e264afb7684a4044cfff2561a07c2fbddf4553f3ed9544fc79d",
+      "bytes": 58835,
+      "width": 1920,
+      "height": 1080,
+      "contactSheet": "fixture-1920-2.png",
+      "contactSheetIndex": 1
+    },
+    {
+      "path": "admin/fixture-1920/admin-brand.png",
+      "sha256": "5422324a5d16f22ad7ce8867e396a7290f1ec6b92575be59519be7c03af47cda",
+      "bytes": 148600,
+      "width": 1920,
+      "height": 1080,
+      "contactSheet": "fixture-1920-1.png",
+      "contactSheetIndex": 7
+    },
+    {
+      "path": "admin/fixture-1920/admin-strategy.png",
+      "sha256": "17cec6a0870fd1a5da79ef0ffb623e859b1227bb8e6af1033e38e4f4dd2bfca3",
+      "bytes": 66619,
+      "width": 1920,
+      "height": 1080,
+      "contactSheet": "fixture-1920-2.png",
+      "contactSheetIndex": 8
+    },
+    {
+      "path": "admin/fixture-1920/admin-demand-ppt.png",
+      "sha256": "7f1a16003c1dd1eabb467d04b832e5604a79629b0ed4e7ff73b61e225d3f2a8f",
+      "bytes": 74450,
+      "width": 1920,
+      "height": 1080,
+      "contactSheet": "fixture-1920-2.png",
+      "contactSheetIndex": 4
+    },
+    {
+      "path": "admin/fixture-1920/admin-m4-tab1.png",
+      "sha256": "0f2ca4a5216eff6850b988d0a00f69da9a3256fcc2eee1fcd69239bfc68da125",
+      "bytes": 70767,
+      "width": 1920,
+      "height": 1080,
+      "contactSheet": "fixture-1920-2.png",
+      "contactSheetIndex": 5
+    },
+    {
+      "path": "admin/fixture-1920/admin-m4-tab2.png",
+      "sha256": "29f5b16f9ae5bce1c02148dab7e3c6788de85a2388611ed1d059a819a605d194",
+      "bytes": 63337,
+      "width": 1920,
+      "height": 1080,
+      "contactSheet": "fixture-1920-2.png",
+      "contactSheetIndex": 6
+    },
+    {
+      "path": "admin/fixture-1920/admin-m4-tab3.png",
+      "sha256": "324e42e7ead6885cfde72c8ebcc7f5de6c61034582af5e63ba96559c2163b014",
+      "bytes": 71958,
+      "width": 1920,
+      "height": 1080,
+      "contactSheet": "fixture-1920-2.png",
+      "contactSheetIndex": 7
+    },
+    {
+      "path": "admin/fixture-1920/admin-ai.png",
+      "sha256": "789632a60a2ba6e03443ff32660926b7a64c02f0de76366e698d9aaa414bf576",
+      "bytes": 58730,
+      "width": 1920,
+      "height": 1080,
+      "contactSheet": "fixture-1920-1.png",
+      "contactSheetIndex": 6
+    },
+    {
+      "path": "admin/fixture-1920/admin-workflow-designer.png",
+      "sha256": "bf0685de9b82b3300a5f02f2b636b5b67ec8d52626558f16e72363e2f59dd906",
+      "bytes": 48325,
+      "width": 1920,
+      "height": 1080,
+      "contactSheet": "fixture-1920-3.png",
+      "contactSheetIndex": 1
+    },
+    {
+      "path": "admin/fixture-1920/admin-workflow-templates.png",
+      "sha256": "7f7f23bbdccf1835998664d4b95098796dfb37cdc13f46763035483b21f56fcc",
+      "bytes": 50262,
+      "width": 1920,
+      "height": 1080,
+      "contactSheet": "fixture-1920-3.png",
+      "contactSheetIndex": 4
+    },
+    {
+      "path": "admin/fixture-1920/admin-workflow-instances.png",
+      "sha256": "b752a285690c196979d163fa39c6cf4a8d1bed2cbda6bb284fb82761655c51d3",
+      "bytes": 49898,
+      "width": 1920,
+      "height": 1080,
+      "contactSheet": "fixture-1920-3.png",
+      "contactSheetIndex": 2
+    },
+    {
+      "path": "admin/fixture-1920/admin-workflow-tasks.png",
+      "sha256": "4e23907c33c804fd1d01e4bf78ca2650f1770689df780d6fa302c4ccaede324e",
+      "bytes": 62925,
+      "width": 1920,
+      "height": 1080,
+      "contactSheet": "fixture-1920-3.png",
+      "contactSheetIndex": 3
+    },
+    {
+      "path": "admin/fixture-1920/admin-admin-overview.png",
+      "sha256": "3c92f312c3526458daced0c38944746158ba2d516e4cce534ab596094f282d90",
+      "bytes": 91452,
+      "width": 1920,
+      "height": 1080,
+      "contactSheet": "fixture-1920-1.png",
+      "contactSheetIndex": 3
+    },
+    {
+      "path": "admin/fixture-1920/admin-admin-users.png",
+      "sha256": "850cee98460699ecb9b8e3c815e3f292c62e7b785e43de2885fe5fefa83b1b4e",
+      "bytes": 62805,
+      "width": 1920,
+      "height": 1080,
+      "contactSheet": "fixture-1920-1.png",
+      "contactSheetIndex": 5
+    },
+    {
+      "path": "admin/fixture-1920/admin-admin-knowledge.png",
+      "sha256": "ac63b81e2586d2e687763622206b1a3c37b2e7b07710b95408ef3f4fe6abbaba",
+      "bytes": 48002,
+      "width": 1920,
+      "height": 1080,
+      "contactSheet": "fixture-1920-1.png",
+      "contactSheetIndex": 2
+    },
+    {
+      "path": "admin/fixture-1920/admin-admin-ai-audit.png",
+      "sha256": "0ad90d0261c2d6f73d3055e151f3b696d8e95202d25207f95e63ecf5ec295a40",
+      "bytes": 55019,
+      "width": 1920,
+      "height": 1080,
+      "contactSheet": "fixture-1920-1.png",
+      "contactSheetIndex": 1
+    },
+    {
+      "path": "admin/fixture-1920/admin-admin-tokens.png",
+      "sha256": "91844a99b5a978fed8bc082a1d91e1251cdef333fb00555d78a73d52a371bf66",
+      "bytes": 47906,
+      "width": 1920,
+      "height": 1080,
+      "contactSheet": "fixture-1920-1.png",
+      "contactSheetIndex": 4
+    },
+    {
+      "path": "user/fixture-1920/user-crm-board.png",
+      "sha256": "f4cb2188c31d83009fca3e55c972f144150a2331f6848c45500af25c5fc79172",
+      "bytes": 109667,
+      "width": 1920,
+      "height": 1080,
+      "contactSheet": "fixture-1920-3.png",
+      "contactSheetIndex": 7
+    },
+    {
+      "path": "user/fixture-1920/user-crm-detail.png",
+      "sha256": "d086193bf760c363b53aae126bc8f2387ad806e0e2c5a5f657f2369505bbb241",
+      "bytes": 90695,
+      "width": 1920,
+      "height": 1080,
+      "contactSheet": "fixture-1920-3.png",
+      "contactSheetIndex": 8
+    },
+    {
+      "path": "user/fixture-1920/user-ai.png",
+      "sha256": "bf4d7c82236ab93fb1266043daa8ed79aa1565a8b2c03ae7bc0ad727019493ce",
+      "bytes": 56655,
+      "width": 1920,
+      "height": 1080,
+      "contactSheet": "fixture-1920-3.png",
+      "contactSheetIndex": 6
+    },
+    {
+      "path": "public/fixture-mobile/public-login.png",
+      "sha256": "39fa6d83dd411958b4d757b005fb98873b204d27fa9985643fe448bc97374fec",
+      "bytes": 18389,
+      "width": 390,
+      "height": 844,
+      "contactSheet": "fixture-mobile-3.png",
+      "contactSheetIndex": 5
+    },
+    {
+      "path": "admin/fixture-mobile/admin-crm-board.png",
+      "sha256": "2a4570d0575bb570053bb88d4a66ccceaa6a99f3e1bc815c9fba912c1a13901f",
+      "bytes": 28980,
+      "width": 390,
+      "height": 844,
+      "contactSheet": "fixture-mobile-1.png",
+      "contactSheetIndex": 8
+    },
+    {
+      "path": "admin/fixture-mobile/admin-crm-detail-pipeline.png",
+      "sha256": "a50dff248d3d91b45d7771dfd8b67ebb0b030a9bb53a241d5cd7a42482f0a02e",
+      "bytes": 39529,
+      "width": 390,
+      "height": 844,
+      "contactSheet": "fixture-mobile-2.png",
+      "contactSheetIndex": 2
+    },
+    {
+      "path": "admin/fixture-mobile/admin-crm-detail-seapool.png",
+      "sha256": "1e019da083db2308507e6338aa2b71a4fa43c9ff4c68f5bd0ef15c2939462135",
+      "bytes": 39530,
+      "width": 390,
+      "height": 844,
+      "contactSheet": "fixture-mobile-2.png",
+      "contactSheetIndex": 3
+    },
+    {
+      "path": "admin/fixture-mobile/admin-crm-detail-opportunities.png",
+      "sha256": "ad29cd431f2abed95ce4394015b942feda4584522f49e46f0407ad9fc294b5ef",
+      "bytes": 31924,
+      "width": 390,
+      "height": 844,
+      "contactSheet": "fixture-mobile-2.png",
+      "contactSheetIndex": 1
+    },
+    {
+      "path": "admin/fixture-mobile/admin-brand.png",
+      "sha256": "1532f8d72526324867bd098da35552b1ef2355b2f5daccdd89cad290075fbee8",
+      "bytes": 36194,
+      "width": 390,
+      "height": 844,
+      "contactSheet": "fixture-mobile-1.png",
+      "contactSheetIndex": 7
+    },
+    {
+      "path": "admin/fixture-mobile/admin-strategy.png",
+      "sha256": "845fb5f32cd5894787f659c41c48a37a630e50b3b6c628734715557f5314a018",
+      "bytes": 39710,
+      "width": 390,
+      "height": 844,
+      "contactSheet": "fixture-mobile-2.png",
+      "contactSheetIndex": 8
+    },
+    {
+      "path": "admin/fixture-mobile/admin-demand-ppt.png",
+      "sha256": "9710f91437a5558dae1f472c2523db811d231535298c767bb2270757e6520e99",
+      "bytes": 42459,
+      "width": 390,
+      "height": 844,
+      "contactSheet": "fixture-mobile-2.png",
+      "contactSheetIndex": 4
+    },
+    {
+      "path": "admin/fixture-mobile/admin-m4-tab1.png",
+      "sha256": "f52e5d7a489839c445aefbde736000149f99576098c0b3b4e728fbf0bf6cb121",
+      "bytes": 34038,
+      "width": 390,
+      "height": 844,
+      "contactSheet": "fixture-mobile-2.png",
+      "contactSheetIndex": 5
+    },
+    {
+      "path": "admin/fixture-mobile/admin-m4-tab2.png",
+      "sha256": "588cb1d08a764b9104e390e7474e0171e0ba2f260b9e8951fa344e5ffee22fc2",
+      "bytes": 32731,
+      "width": 390,
+      "height": 844,
+      "contactSheet": "fixture-mobile-2.png",
+      "contactSheetIndex": 6
+    },
+    {
+      "path": "admin/fixture-mobile/admin-m4-tab3.png",
+      "sha256": "961acd979f41339c958e7f39282c278361e1fef4750bfdad290216a6156f38a5",
+      "bytes": 41312,
+      "width": 390,
+      "height": 844,
+      "contactSheet": "fixture-mobile-2.png",
+      "contactSheetIndex": 7
+    },
+    {
+      "path": "admin/fixture-mobile/admin-ai.png",
+      "sha256": "f357821486f1a9229317dda6ea25081742ae0519a08d30c28697340a4f7f720f",
+      "bytes": 29593,
+      "width": 390,
+      "height": 844,
+      "contactSheet": "fixture-mobile-1.png",
+      "contactSheetIndex": 6
+    },
+    {
+      "path": "admin/fixture-mobile/admin-workflow-designer.png",
+      "sha256": "ef62e264ccd1b4b8b6b0afe8b6a2400eec18df03b8ac77b3dd8c7e7236e4b3d0",
+      "bytes": 16556,
+      "width": 390,
+      "height": 844,
+      "contactSheet": "fixture-mobile-3.png",
+      "contactSheetIndex": 1
+    },
+    {
+      "path": "admin/fixture-mobile/admin-workflow-templates.png",
+      "sha256": "7dbb9e17a122cb00e589605423d8c74a9b1683303b50e4aec00e404ffc24b9b1",
+      "bytes": 21446,
+      "width": 390,
+      "height": 844,
+      "contactSheet": "fixture-mobile-3.png",
+      "contactSheetIndex": 4
+    },
+    {
+      "path": "admin/fixture-mobile/admin-workflow-instances.png",
+      "sha256": "4e683403b7d8a31063add09ecaccb6c9550e62f6593d96cce433a6be4147990f",
+      "bytes": 20218,
+      "width": 390,
+      "height": 844,
+      "contactSheet": "fixture-mobile-3.png",
+      "contactSheetIndex": 2
+    },
+    {
+      "path": "admin/fixture-mobile/admin-workflow-tasks.png",
+      "sha256": "3f20860ecaaa559dea601dc118b517f769ca7a52efe100e88329e1dd51ab5d1a",
+      "bytes": 34997,
+      "width": 390,
+      "height": 844,
+      "contactSheet": "fixture-mobile-3.png",
+      "contactSheetIndex": 3
+    },
+    {
+      "path": "admin/fixture-mobile/admin-admin-overview.png",
+      "sha256": "c248f1d82b3f438f793c356a79e8e290c90de976094126c99317ced455ac9fa2",
+      "bytes": 26674,
+      "width": 390,
+      "height": 844,
+      "contactSheet": "fixture-mobile-1.png",
+      "contactSheetIndex": 3
+    },
+    {
+      "path": "admin/fixture-mobile/admin-admin-users.png",
+      "sha256": "9997c61f89adb762e065bb2d29477ccb9b1a8e61ff9bc9f4948121982a1e4734",
+      "bytes": 29869,
+      "width": 390,
+      "height": 844,
+      "contactSheet": "fixture-mobile-1.png",
+      "contactSheetIndex": 5
+    },
+    {
+      "path": "admin/fixture-mobile/admin-admin-knowledge.png",
+      "sha256": "e9d90862fd0c3ebdfb564413a50571ded874cf23cf8e7053ad7858cbdb58b267",
+      "bytes": 21084,
+      "width": 390,
+      "height": 844,
+      "contactSheet": "fixture-mobile-1.png",
+      "contactSheetIndex": 2
+    },
+    {
+      "path": "admin/fixture-mobile/admin-admin-ai-audit.png",
+      "sha256": "4c7e5973e4df9b3e9cdb14c9af034ec4427745c58c2689790efe6d3ef7c19d84",
+      "bytes": 25459,
+      "width": 390,
+      "height": 844,
+      "contactSheet": "fixture-mobile-1.png",
+      "contactSheetIndex": 1
+    },
+    {
+      "path": "admin/fixture-mobile/admin-admin-tokens.png",
+      "sha256": "c9c05212f3ace16bf05e2dbed33d449ea1e6e30b352edd83210a9b25bbe04d2d",
+      "bytes": 21060,
+      "width": 390,
+      "height": 844,
+      "contactSheet": "fixture-mobile-1.png",
+      "contactSheetIndex": 4
+    },
+    {
+      "path": "user/fixture-mobile/user-crm-board.png",
+      "sha256": "2a4570d0575bb570053bb88d4a66ccceaa6a99f3e1bc815c9fba912c1a13901f",
+      "bytes": 28980,
+      "width": 390,
+      "height": 844,
+      "contactSheet": "fixture-mobile-3.png",
+      "contactSheetIndex": 7
+    },
+    {
+      "path": "user/fixture-mobile/user-crm-detail.png",
+      "sha256": "375690ad72c6ad6a67d4a3d742eed95923513e771d497d654d22462926870d78",
+      "bytes": 38090,
+      "width": 390,
+      "height": 844,
+      "contactSheet": "fixture-mobile-3.png",
+      "contactSheetIndex": 8
+    },
+    {
+      "path": "user/fixture-mobile/user-ai.png",
+      "sha256": "f357821486f1a9229317dda6ea25081742ae0519a08d30c28697340a4f7f720f",
+      "bytes": 29593,
+      "width": 390,
+      "height": 844,
+      "contactSheet": "fixture-mobile-3.png",
+      "contactSheetIndex": 6
+    }
+  ],
+  "contactSheets": [
+    {
+      "name": "fixture-1440-1.png",
+      "sha256": "5009bf9a467611f1e62492c052cf14c4213218bce812c21db649516ed424ba0a",
+      "bytes": 238861,
+      "rawCaptures": [
+        "admin/fixture-1440/admin-admin-ai-audit.png",
+        "admin/fixture-1440/admin-admin-knowledge.png",
+        "admin/fixture-1440/admin-admin-overview.png",
+        "admin/fixture-1440/admin-admin-tokens.png",
+        "admin/fixture-1440/admin-admin-users.png",
+        "admin/fixture-1440/admin-ai.png",
+        "admin/fixture-1440/admin-brand.png",
+        "admin/fixture-1440/admin-crm-board.png"
+      ]
+    },
+    {
+      "name": "fixture-1440-2.png",
+      "sha256": "bebb37063658ecaa1bb132ad714e12f26137b6b06fffa6be3e913e9e4ecb653e",
+      "bytes": 224804,
+      "rawCaptures": [
+        "admin/fixture-1440/admin-crm-detail-opportunities.png",
+        "admin/fixture-1440/admin-crm-detail-pipeline.png",
+        "admin/fixture-1440/admin-crm-detail-seapool.png",
+        "admin/fixture-1440/admin-demand-ppt.png",
+        "admin/fixture-1440/admin-m4-tab1.png",
+        "admin/fixture-1440/admin-m4-tab2.png",
+        "admin/fixture-1440/admin-m4-tab3.png",
+        "admin/fixture-1440/admin-strategy.png"
+      ]
+    },
+    {
+      "name": "fixture-1440-3.png",
+      "sha256": "94c744fbcfb6eb1b9c5ef07919f4dc520eac6f89102e79d92d2f8a86def6784c",
+      "bytes": 209616,
+      "rawCaptures": [
+        "admin/fixture-1440/admin-workflow-designer.png",
+        "admin/fixture-1440/admin-workflow-instances.png",
+        "admin/fixture-1440/admin-workflow-tasks.png",
+        "admin/fixture-1440/admin-workflow-templates.png",
+        "public/fixture-1440/public-login.png",
+        "user/fixture-1440/user-ai.png",
+        "user/fixture-1440/user-crm-board.png",
+        "user/fixture-1440/user-crm-detail.png"
+      ]
+    },
+    {
+      "name": "fixture-1920-1.png",
+      "sha256": "134b58e26a8f7aa91d58270201408d235bff52f14d50e27769d24cb112c06427",
+      "bytes": 180495,
+      "rawCaptures": [
+        "admin/fixture-1920/admin-admin-ai-audit.png",
+        "admin/fixture-1920/admin-admin-knowledge.png",
+        "admin/fixture-1920/admin-admin-overview.png",
+        "admin/fixture-1920/admin-admin-tokens.png",
+        "admin/fixture-1920/admin-admin-users.png",
+        "admin/fixture-1920/admin-ai.png",
+        "admin/fixture-1920/admin-brand.png",
+        "admin/fixture-1920/admin-crm-board.png"
+      ]
+    },
+    {
+      "name": "fixture-1920-2.png",
+      "sha256": "8c4870ce3f47ca347d1b2d2385e6721346dd40f067e7bd354ab8c661a001ee3c",
+      "bytes": 163842,
+      "rawCaptures": [
+        "admin/fixture-1920/admin-crm-detail-opportunities.png",
+        "admin/fixture-1920/admin-crm-detail-pipeline.png",
+        "admin/fixture-1920/admin-crm-detail-seapool.png",
+        "admin/fixture-1920/admin-demand-ppt.png",
+        "admin/fixture-1920/admin-m4-tab1.png",
+        "admin/fixture-1920/admin-m4-tab2.png",
+        "admin/fixture-1920/admin-m4-tab3.png",
+        "admin/fixture-1920/admin-strategy.png"
+      ]
+    },
+    {
+      "name": "fixture-1920-3.png",
+      "sha256": "80991f7f74937c8a37fad290b8e8375418033d202dc1bc2902aedc1705799646",
+      "bytes": 150771,
+      "rawCaptures": [
+        "admin/fixture-1920/admin-workflow-designer.png",
+        "admin/fixture-1920/admin-workflow-instances.png",
+        "admin/fixture-1920/admin-workflow-tasks.png",
+        "admin/fixture-1920/admin-workflow-templates.png",
+        "public/fixture-1920/public-login.png",
+        "user/fixture-1920/user-ai.png",
+        "user/fixture-1920/user-crm-board.png",
+        "user/fixture-1920/user-crm-detail.png"
+      ]
+    },
+    {
+      "name": "fixture-mobile-1.png",
+      "sha256": "d69dae579c068ac60f5cbb063831dc7dd36a330be410044617f25098a9183e34",
+      "bytes": 203105,
+      "rawCaptures": [
+        "admin/fixture-mobile/admin-admin-ai-audit.png",
+        "admin/fixture-mobile/admin-admin-knowledge.png",
+        "admin/fixture-mobile/admin-admin-overview.png",
+        "admin/fixture-mobile/admin-admin-tokens.png",
+        "admin/fixture-mobile/admin-admin-users.png",
+        "admin/fixture-mobile/admin-ai.png",
+        "admin/fixture-mobile/admin-brand.png",
+        "admin/fixture-mobile/admin-crm-board.png"
+      ]
+    },
+    {
+      "name": "fixture-mobile-2.png",
+      "sha256": "a8ac1bdb37d8fb1e1e346e2efef9342302316e5c6632cfb0be615adf1202901d",
+      "bytes": 262442,
+      "rawCaptures": [
+        "admin/fixture-mobile/admin-crm-detail-opportunities.png",
+        "admin/fixture-mobile/admin-crm-detail-pipeline.png",
+        "admin/fixture-mobile/admin-crm-detail-seapool.png",
+        "admin/fixture-mobile/admin-demand-ppt.png",
+        "admin/fixture-mobile/admin-m4-tab1.png",
+        "admin/fixture-mobile/admin-m4-tab2.png",
+        "admin/fixture-mobile/admin-m4-tab3.png",
+        "admin/fixture-mobile/admin-strategy.png"
+      ]
+    },
+    {
+      "name": "fixture-mobile-3.png",
+      "sha256": "43bfd3ea2c9fc26e537f45289021de1e5d75bba4ff96102606a13dc0cf3b223d",
+      "bytes": 221959,
+      "rawCaptures": [
+        "admin/fixture-mobile/admin-workflow-designer.png",
+        "admin/fixture-mobile/admin-workflow-instances.png",
+        "admin/fixture-mobile/admin-workflow-tasks.png",
+        "admin/fixture-mobile/admin-workflow-templates.png",
+        "public/fixture-mobile/public-login.png",
+        "user/fixture-mobile/user-ai.png",
+        "user/fixture-mobile/user-crm-board.png",
+        "user/fixture-mobile/user-crm-detail.png"
+      ]
+    }
+  ]
+}
